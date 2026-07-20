@@ -1,0 +1,9 @@
+{
+  "name": "Kỷ An - Vật liệu xây dựng",
+  "short_name": "Kỷ An",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111827",
+  "icons": []
+}

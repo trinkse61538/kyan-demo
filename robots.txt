@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kyan.khaitringuyen.com/sitemap.xml

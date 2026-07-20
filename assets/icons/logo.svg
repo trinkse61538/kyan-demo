@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" role="img" aria-labelledby="title desc">
+<title id="title">Kỷ An</title><desc id="desc">Biểu tượng công trình và chữ Kỷ An</desc>
+<rect width="88" height="88" rx="20" fill="#f59e0b"/>
+<path d="M18 66V36l26-17 26 17v30H55V48H33v18H18Z" fill="#111827"/>
+<path d="M28 39h31M44 19v47" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+<text x="105" y="45" font-family="Arial, sans-serif" font-size="34" font-weight="800" fill="#111827">KỶ AN</text>
+<text x="106" y="68" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="2.1" fill="#6b7280">VẬT LIỆU XÂY DỰNG</text>
+</svg>
